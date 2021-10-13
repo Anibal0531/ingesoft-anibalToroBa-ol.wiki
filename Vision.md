@@ -1,3 +1,4 @@
-El sistema de gestión para vehículos de mercancía GPS, es un aplicativo que servirá para el mejoramiento del sistema de entrega de mercacia en el menor tiempo posible.
+El sistema de gestión para vehículos de mercancía GPS, es un aplicativo que servirá para el mejoramiento del sistema de entrega de mercancía en el menor tiempo posible.
 
 OBJETIVO
+este nuevo aplicativo marcara la diferencia en los aplicativos que existen hoy en día, ya que estos cuentan con dos problemas principales que seria, el primero es que cuando un vehículo entra a un túnel o en un aparcamiento, estos pierden la señal muy fácilmente por que se perdería la señal con los satélites, al suceder este acontecimiento al receptor le llegaría la información incompleta a cerca de la situación del vehículo. La idea de nuestro sistema es, que al momento de perder conectividad con los satélites por que el vehículo ingreso a un túnel o a un aparcamiento, este sistema creara o proyectara una posible ruta en la cual el vehículo ha pasado, de este modo la información llegara completa al receptor 
