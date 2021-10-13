@@ -1,1 +1,1 @@
-asĺxc,wq m'0oewfkelcm¿\efñ. @€đ~ł @|
+El sistema de gestión para vehículos de mercancía GPS,
