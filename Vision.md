@@ -5,3 +5,6 @@ este nuevo aplicativo marcara la diferencia en los aplicativos que existen hoy e
 
 ALCANCE
 Este aplicativo ayudara al mejoramiento y rendimiento en el momento de hacer entregas en el menor tiempo posible por parte del conductor, también dará conocimiento e información detallada al receptor de la ruta y tiempo que ha tomado el vehículo en tiempo real.
+
+DECLARACIÓN DEL PROBLEMA
+El problema mas común que se esta solucionando entre los GPS de hoy en día, es que genera o crea una posible trayectoria del vehículo transportador de mercancía, cuando este pase por túneles o pase por aparcamientos en donde el aplicativo pueda perder la señal con los satélites. también generara un envió de información completa y detallada al receptor durante el transcurso y final de la trayectoria del vehículo.
