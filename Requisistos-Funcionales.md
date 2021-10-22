@@ -6,3 +6,4 @@ Los requerimientos funcionales para el sistema GPS para vehículos de transporte
 5-información de desvíos de rutas
 6-Descripción de los reportes del sistema y otras salidas.
 7-Definición de quien puede ingresar datos en el sistema.
+8-Ubicación exacta del vehículo
