@@ -1,5 +1,5 @@
 Los requerimientos funcionales para el sistema GPS para vehículos de transporte son:
-1-Descripciones de los datos a ser ingresados en el sistema.
+1-Registro de los datos del usuario en el sistema.
 2-verificación de los datos ingresados.
 3-Descripción de los flujos de trabajo realizados por el sistema.
 4-análisis de rutas.
