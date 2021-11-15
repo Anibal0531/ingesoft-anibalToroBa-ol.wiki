@@ -1,1 +1,1 @@
-empezando a elaborar planillas
+![administrativo](Captura de pantalla de 2021-11-08 20-14-07.png)
