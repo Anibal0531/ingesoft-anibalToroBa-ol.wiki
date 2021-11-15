@@ -37,3 +37,6 @@ Spt --> CU_GR_07
 
 (CU_ANR_06) .> (CU_GR_07):include
 @enduml
+
+url en donde se presental las planillas del caso de usos
+https://docs.google.com/spreadsheets/d/1kG95MOL0Hy1hRs1yxOgPD2-1DHJhv2ebU0uIGhe3Dms/edit#gid=1492973044
